@@ -21,3 +21,8 @@ resource "aws_vpc" "test" {
     }
 
 }
+
+resource "aws_s3_bucket" "mybucket wefwefw" {
+    bucket = var.tag
+    acl    = "private"
+}
